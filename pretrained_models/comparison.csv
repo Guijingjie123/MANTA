@@ -1,0 +1,11 @@
+checkpoint,davis_rmse,kiba_rmse
+contextpred.pth,0.2619573284,0.2715527000
+edgepred.pth,0.1741484711,0.1779269378
+infomax.pth,0.7555688262,0.7937144603
+masking.pth,0.1451730311,0.1459734310
+supervised.pth,2.04702504e-8,3.05848450e-8
+supervised_contextpred.pth,0.1326102825,0.1536521283
+supervised_edgepred.pth,0.1225495167,0.1400736609
+supervised_infomax.pth,0.1398364274,0.1566258558
+supervised_masking.pth,0.1347886871,0.1484108671
+esm2_t6_8M_UR50D,1.03903780e-7,9.77286907e-8
