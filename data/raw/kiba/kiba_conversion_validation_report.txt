@@ -1,0 +1,42 @@
+KIBA conversion validation report
+=================================
+ligands_can.txt entries: 2111
+proteins.txt entries: 229
+Y shape: 2111 x 229
+Y non-NaN samples: 118254
+Y NaN cells: 365165
+
+Output files:
+- kiba_drugs.csv rows: 2111
+- kiba_proteins.csv rows: 229
+- kiba_interactions.csv rows: 118254
+
+Original split/fold counts:
+- train fold 0: 19709
+- train fold 1: 19709
+- train fold 2: 19709
+- train fold 3: 19709
+- train fold 4: 19709
+- test fold -1: 19709
+
+Checks:
+- Y rows == ligand count: True
+- Y cols == protein count: True
+- Fold indices all within [0, 118253]: True
+- Train/test overlap count: 0
+- Duplicate assignment count across all folds/test: 0
+- Fold coverage equals all non-NaN samples: True
+- Missing sample_idx count: 0
+- Extra out-of-range sample_idx count: 0
+
+Affinity summary:
+- min: 0
+- max: 17.200179498
+- mean: 11.7199347699
+- std: 0.836943091053
+
+Column definitions:
+- sample_idx: index in the non-NaN Y positions returned by np.where(~np.isnan(Y)); this is the index used by the original fold files.
+- drug_idx/protein_idx: row/column index in Y and in the generated drugs/proteins CSV files.
+- split: original split assignment; train or test.
+- fold: 0-4 for original training CV folds; -1 for original held-out test fold.
